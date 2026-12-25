@@ -97,7 +97,7 @@ jobs:
         run: npm --prefix frontend ci
 
       - name: TypeScript type check
-        run: npx --prefix frontend tsc --noEmit
+        run: npm --prefix frontend exec -- tsc -p frontend/tsconfig.json --noEmit
 
       - name: Lint (advisory until @ts-nocheck and dist/ are cleaned up)
         continue-on-error: true
